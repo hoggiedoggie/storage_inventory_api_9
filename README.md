@@ -1,4 +1,4 @@
-# Storage Inventory API (Lab 8)
+# Storage Inventory API (Lab 9)
 ----
 Реализация событийно-ориентированной архитектуры (Event-Driven Architecture) для выполнения фоновых задач (отправка Email-уведомлений) с использованием RabbitMQ в качестве брокера сообщений.
 ----
